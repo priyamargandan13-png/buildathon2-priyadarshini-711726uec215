@@ -1,13 +1,12 @@
-# 🚀 Project Name
+#   Priyadarshini's Snack Recommender
 
-> **One sentence:** what does it do, and who is it for?
-
-**Tool:** Streamlit · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+> **One sentence:** It helps Priyadarshini choose mixed snacks and save favorites.
+**Tool:** Streamlit · **Made by:** Priyadarshini (711726UEC215) · **Event:** Buildathon 2
 
 ## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+- Choose from five snacks
+- Add snacks to favorites
+- Show the favorite count
 
 ## ▶️ How to run
 ```powershell
@@ -19,10 +18,16 @@ streamlit run app.py
 ```
 
 ## 📸 Screenshot
-![screenshot](screenshot.png)
+Not added yet
 
 ## 🧠 What I learned
-- ...
+- Learned how to create a Streamlit application.
+- Learned how to use selectboox and buttons
+- Learned how to use if-else conditions.
+- Learned how session_state store favorite snacks.
+- Learned how to display result using Streamlit
 
 ## 🔮 What I'd add next
-- ...
+- Add images for each snack.
+- Add a remove-from-favorites option.
+- Improve the app design.

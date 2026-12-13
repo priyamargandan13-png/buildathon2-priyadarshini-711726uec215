@@ -12,7 +12,7 @@ import streamlit as st
 
 # ---------- 1. Page setup ----------
 # TODO: your app's name and an emoji
-st.set_page_config(page_title="My Project", page_icon="🚀")
+st.set_page_config(page_title="Snack Recommender", page_icon="🍿")
 
 
 # ---------- 2. Memory (session_state) ----------
@@ -26,22 +26,22 @@ if "entries" not in st.session_state:
 # ---------- 3. Sidebar (optional) ----------
 with st.sidebar:
     st.header("About")
-    st.write("TODO: one line about your app, and your name")
-
-
-# ---------- 4. Title ----------
-st.title("🚀 My Project")
-st.caption("TODO: say in one sentence what your app does")
+    st.write("Mixed snack suggestions by Priyadarshini")
+ #---------- 4. Title ----------
+st.title("🍿 Priyadarshini's Snack Recommender")
+st.caption("Find mixed snacks and save your favorites.")
 
 
 # ---------- 5. Inputs ----------
 # TODO: replace with your inputs (text_input, number_input, selectbox, slider...)
-text = st.text_input("Type something")
+text = st.selectbox("Choose a snack", ["Pani Puri", "Kaalan", "Egg puff", "Momos", "Samosa",]) 
+
+
 
 
 # ---------- 6. Action + logic ----------
 # TODO: replace with what should happen when the user clicks
-if st.button("Add"):
+if st.button("Add to favorites"):
     if text:
         st.session_state.entries.append(text)
         st.success(f"Added: {text}")
@@ -51,9 +51,10 @@ if st.button("Add"):
 
 # ---------- 7. Output ----------
 # TODO: show your results: st.write, st.metric, st.table, st.bar_chart...
-st.subheader("Your items")
+st.metric("Favorite count", len(st.session_state.entries))
+st.subheader("My Favorite Snacks")
 if st.session_state.entries:
     for number, item in enumerate(st.session_state.entries, start=1):
         st.write(f"{number}. {item}")
 else:
-    st.info("Nothing yet. Add something above!")
+    st.info("No favorites added yet.")
